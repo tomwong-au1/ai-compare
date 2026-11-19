@@ -2,6 +2,10 @@
 
 記錄 AI Model API Pricing Directory 網站嘅建立、功能更新同介面調整。
 
+## 2026-11-19
+
+- 將 Google Gemini 4 Neon 加入預設指定模型清單，級數列為中階；價格由 OpenRouter API 即時載入。
+
 ## 2026-11-14
 
 - 在模型表加入可排序嘅 Intelligence、Coding 同 Agentic Index 欄位；分數由 `models.json` 嘅 `modelIndices` 手動管理，暫無分數會留空顯示。補入 Artificial Analysis 可查到嘅 Intelligence Index；其他指數只保留已有來源嘅分數。

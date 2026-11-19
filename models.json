@@ -49,6 +49,10 @@
       "level": "intermediate"
     },
     {
+      "id": "google/gemini-4-neon",
+      "level": "intermediate"
+    },
+    {
       "id": "anthropic/claude-fable-5.2",
       "level": "flagship"
     }
