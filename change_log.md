@@ -2,6 +2,10 @@
 
 記錄 AI Model API Pricing Directory 網站嘅建立、功能更新同介面調整。
 
+## 2026-12-11
+
+- 從 `models.json`（預設指定模型清單及 `modelIndices`）移除 Google Gemini 3.8 Flash 同 Gemini 4 Argon，並同步清理 `index.html` 同 `ai_compare.html` 入面嘅 Gemini 4 Argon 舊資料。
+
 ## 2026-11-19
 
 - 將 Google Gemini 4 Neon 加入預設指定模型清單，級數列為中階；價格由 OpenRouter API 即時載入。
