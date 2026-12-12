@@ -47,6 +47,10 @@
     {
       "id": "anthropic/claude-fable-5.2",
       "level": "flagship"
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "level": "flagship"
     }
   ],
   "excludedModelIdPrefixes": [
@@ -85,6 +89,9 @@
     },
     "anthropic/claude-fable-5.2": {
       "intelligence": 64.6
+    },
+    "openai/gpt-6.3-astra": {
+      "intelligence": 64.0
     }
   }
 }
