@@ -1,7 +1,7 @@
 {
   "featuredModels": [
     {
-      "id": "openai/gpt-6.1-sol",
+      "id": "openai/gpt-6.2-sol",
       "level": "flagship"
     },
     {
@@ -57,8 +57,8 @@
     "anthropic/claude-fable-5.1"
   ],
   "modelIndices": {
-    "openai/gpt-6.1-sol": {
-      "intelligence": 54.6
+    "openai/gpt-6.2-sol": {
+      "intelligence": 57.0
     },
     "openai/gpt-6-luna": {
       "intelligence": 27.9

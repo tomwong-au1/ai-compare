@@ -4,6 +4,7 @@
 
 ## 2026-12-19
 
+- 將 `models.json` 入面嘅 OpenAI GPT-6.1 Sol（`openai/gpt-6.1-sol`）升級為 GPT-6.2 Sol（`openai/gpt-6.2-sol`，旗艦級），並更新 Artificial Analysis Intelligence Index 分數為 57.0。
 - 從 `models.json`（預設指定模型清單及 `modelIndices`）移除 Google Gemini 4 Hydrogen（`google/gemini-4-hydrogen`），加入 Google Gemini Helium（`google/gemini-helium`，中階，Intelligence Index 55.0），並確認保留 OpenAI GPT-6.3 Astra（`openai/gpt-6.3-astra`，旗艦級，Intelligence Index 64.0）。
 
 ## 2026-12-12
