@@ -2,6 +2,10 @@
 
 記錄 AI Model API Pricing Directory 網站嘅建立、功能更新同介面調整。
 
+## 2026-12-19
+
+- 從 `models.json`（預設指定模型清單及 `modelIndices`）移除 Google Gemini 4 Hydrogen（`google/gemini-4-hydrogen`），加入 Google Gemini Helium（`google/gemini-helium`，中階，Intelligence Index 55.0），並確認保留 OpenAI GPT-6.3 Astra（`openai/gpt-6.3-astra`，旗艦級，Intelligence Index 64.0）。
+
 ## 2026-12-12
 
 - 將 OpenAI GPT-6.3 Astra（`openai/gpt-6.3-astra`）加入 `models.json` 預設指定模型清單（旗艦級），並補入 Artificial Analysis Intelligence Index 分數（64.0）；價格由 OpenRouter API 即時載入。

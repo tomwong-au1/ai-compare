@@ -33,7 +33,7 @@
       "level": "flagship"
     },
     {
-      "id": "google/gemini-4-hydrogen",
+      "id": "google/gemini-helium",
       "level": "intermediate"
     },
     {
@@ -81,8 +81,8 @@
     "moonshotai/kimi-k3.1-pro": {
       "intelligence": 46.5
     },
-    "google/gemini-4-hydrogen": {
-      "intelligence": 53.9
+    "google/gemini-helium": {
+      "intelligence": 55.0
     },
     "google/gemini-4-carbon": {
       "intelligence": 60.0
